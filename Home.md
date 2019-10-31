@@ -1,3 +1,5 @@
+**_AS471__D.A.G.MADUSANKA__S/14/330_**
+
 **2.a. What is the private key?**
 A private key, also known as a secret key,Cryptographic algorithms which requires two separate keys, one of which is private and one of which is public.Together they are known as a key-pair. In SSH, the public key cryptography is used in both directions(client-server), so two key pairs are used. One key pair is known as a host (server) key other one known as a user (client) key. A user private key is key that is kept secret by the SSH user on client machine.User must never reveal the private key to anyone, including the server (server administrator), not to compromise user(client) identity. To protect the private key, it should be generated locally on a user’s machine (e.g. using PuTTYgen) and stored encrypted by a passphrase. The passphrase should be long enough (that’s why it’s called passphrase, not password). 
 
